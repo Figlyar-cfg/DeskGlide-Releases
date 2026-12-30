@@ -6,7 +6,9 @@ DeskGlide добавляет в Windows 11 полезные инструмент
 
 **[Скачать DeskGlide 0.7.0](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.7.0-preview.b84ba14d/DeskGlide-0.7.0-preview-b84ba14d-Windows-x64.zip)** · [Что нового](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.7.0-preview.b84ba14d) · [Все релизы](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases)
 
-Windows 11 x64 · 23,3 МБ в архиве · 81,4 МБ сам EXE · без установки
+Rust · Windows 11 x64 · 23,3 МБ в архиве · 81,4 МБ сам EXE · без установки
+
+Среднее потребление памяти и процессора для этой версии ещё не измерено.
 
 > 0.7.0 — предварительная версия для тестирования в виртуальной Windows. Часть функций ещё в разработке.
 
@@ -30,9 +32,9 @@ Windows 11 x64 · 23,3 МБ в архиве · 81,4 МБ сам EXE · без у
 
 ## Как запустить
 
-Распакуй архив и открой **DeskGlide.exe** в тестовой виртуальной Windows. Установщик не нужен. Сборка без цифровой подписи: не отключай защиту Windows.
+Распакуй архив и открой **DeskGlide.exe** в тестовой виртуальной Windows. Установщик не нужен. Сборка пока без цифровой подписи.
 
-[Подробности проверки, ограничения и контрольная сумма](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.7.0-preview.b84ba14d) · [Информация о дополнительных компонентах](COMPATIBILITY.md)
+[Подробности релиза](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.7.0-preview.b84ba14d) · [Информация о дополнительных компонентах](COMPATIBILITY.md)
 
 ## Релизы
 

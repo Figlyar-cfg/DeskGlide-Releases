@@ -1,43 +1,71 @@
-[English](README.md) · **[Русский](README.ru.md)**
+**English** · [Русский](README.ru.md)
 
-![DeskGlide: two displays, with the window switcher active on just one](deskglide-banner.svg)
+# DeskGlide
 
-# DeskGlide for Windows
+Desktop tools for window management, media, screenshots and files.
 
-Point at one screen and press **Alt + Tab**. Only its windows enter the switcher; the other screen stays as it was. DeskGlide lives in the Windows 11 notification area and also lets you adjust an app’s volume from its taskbar icon.
+**[Download 0.7.0 developer preview · Windows x64](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.7.0-preview.b84ba14d/DeskGlide-0.7.0-preview-b84ba14d-Windows-x64.zip)**  
+[Release notes and SHA-256](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.7.0-preview.b84ba14d) · [All versions](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases) · [Previous 0.5.11 preview](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.5.11)
 
-**[Download the installer ↗](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.5.11/DeskGlide-Setup-0.5.11.exe)** · [ZIP package](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.5.11/DeskGlide-0.5.11-Windows-x64.zip) · [Release notes & SHA-256](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.5.11)  
-Windows 11 x64 · 0.5.11 preview · Unsigned
+Portable ZIP · 22.2 MiB · build `b84ba14d` · [SHA256SUMS.txt](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.7.0-preview.b84ba14d/SHA256SUMS.txt)
 
-## Four things to try
+> [!IMPORTANT]
+> This is a portable development build, **not an everyday-use release**. Test it in an isolated Windows VM. It is unsigned and has not been performance-optimized. Some controls are explicitly labelled as demonstrations.
 
-| When you want to… | Do this |
-| :--- | :--- |
-| Switch windows on one display | Put the pointer on that display and press <kbd>Alt</kbd> + <kbd>Tab</kbd>. |
-| See the desktop without disturbing the other screen | Press <kbd>Win</kbd> + <kbd>D</kbd> with the pointer on the target display. Press again to restore the windows DeskGlide minimized. |
-| Send the active window to the next monitor | Enable window transfer in settings, then press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd>. The pointer can stay where it is. |
-| Turn down one app, not the whole PC | Scroll over its icon on the taskbar. Set the volume step in settings. |
+![Actual DeskGlide 0.7.0 preview dashboard, Russian UI](assets/screenshots/b84ba14d/home-dark.png)
 
-Each control can be turned off separately. Open the DeskGlide tray menu beside the clock to change shortcuts, adjust settings or quit.
+*The running application in Windows Sandbox, showing the dashboard and module states.*
 
-## First launch
+## What to explore
 
-- **Just trying it?** Choose **Run without installing**. It needs no administrator rights and won’t change what starts at sign-in. Elevated windows may be out of reach.
-- **Keeping it?** Choose **Install or update** and approve the Windows prompt with your own administrator account. DeskGlide starts at sign-in; an update keeps your settings.
+| Area | In the current preview |
+| --- | --- |
+| **Sound and media** | Media controls for Windows media sessions: source selection, artwork, seek, playback and mini-player. Manual mixer for a selected application session. |
+| **Screen and text** | Capture a region; inspect colours and contrast; crop, rotate or paint over an image; export PNG. With optional OCR components installed, recognize Russian and English text locally and copy or save it as TXT. |
+| **Windows and monitors** | Pin and unpin a selected window above others. Monitor and input tools are present, with hardware and global-shortcut verification still pending. |
+| **Command palette** | Find commands and apps, calculate expressions, pin commands and search a selected folder. |
+| **Files** | Calculate folder sizes, compare names, file sizes and modification times, check SHA-256 and resize PNG/JPEG into a new copy. Folder comparison does not inspect file contents. |
 
-This preview is **not digitally signed**. If Windows shows *Unknown publisher*, compare the SHA-256 of your download with the [published hashes](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.5.11). Leave SmartScreen, antivirus and UAC enabled. If your PC does not allow unsigned apps, ask its administrator.
+### A closer look
+
+| Optional local text recognition | Light appearance |
+| --- | --- |
+| [![OCR result with optional components configured and Russian/English test text](assets/screenshots/b84ba14d/ocr-result.png)](assets/screenshots/b84ba14d/ocr-result.png) | [![DeskGlide light appearance settings](assets/screenshots/b84ba14d/settings-light.png)](assets/screenshots/b84ba14d/settings-light.png) |
 
 <details>
-<summary><strong>Compatibility and limits of 0.5.11</strong></summary>
+<summary>Welcome and tool guide</summary>
 
-- DeskGlide skips full-screen surfaces and windows Windows does not allow it to move.
-- Taskbar volume works when DeskGlide can match the icon to a Core Audio session. Shared, ambiguous or exclusive sessions may not be controllable.
-- This preview improves matching for grouped windows and nonstandard taskbar IDs. Its additional matching method was verified with Telegram on Windows 11 build 26300 and runs only on that build. Other builds use the existing methods.
-- 142 audio regression checks and 109 project tests passed. Upgrading from 0.5.10 was tested; a clean install on a separate PC has not yet been verified.
-- This version works offline, has no ads or telemetry, and does not check for updates. Find new downloads in [Releases](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases).
+![The welcome guide in the running application](assets/screenshots/b84ba14d/welcome.png)
 
 </details>
 
-## По-русски
+## Try it safely
 
-[Скачать DeskGlide и прочитать инструкцию на русском →](README.ru.md)
+1. Download the [portable ZIP](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.7.0-preview.b84ba14d/DeskGlide-0.7.0-preview-b84ba14d-Windows-x64.zip) and compare its SHA-256 with the value on the [release page](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.7.0-preview.b84ba14d).
+2. Transfer the archive to a separate Windows 11 x64 VM and extract the entire folder.
+3. Run **DeskGlide.exe** as an ordinary user. No installer is included.
+4. OCR is optional and its runtime and models are **not included**. Follow the optional OCR setup instructions in `OCR-OPTIONAL.txt` inside the ZIP, including the exact component versions and checksums. Install Microsoft's [Visual C++ x64 redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) in the guest if needed.
+
+Do not turn off SmartScreen, antivirus or UAC to run an unsigned preview.
+
+## Verification
+
+**1,118 automated tests passed** in 75 suites, and two skipped tests passed in separate runs. Two live-audio/shortcut checks remain unrun.
+
+For build `b84ba14d`, Windows Sandbox checks confirmed local OCR of a bilingual PNG with the optional components configured, text copying and TXT saving; folder size/comparison; pinning and unpinning; and muting/restoring a deliberately silent test audio session.
+
+Media transport, screen editing, palette, image resizing and checksum operations were also exercised during earlier development. Physical monitors and audio outputs, real music/chat applications, Bluetooth devices and fullscreen games have not been accepted end-to-end. Global Alt+Tab/Win+D and wheel control over other app icons from 0.5.11 are not yet available as verified everyday-use features in this build. Wheel control is a demonstration. The mini-player cannot yet guarantee placement between taskbar icons; the mixer does not move sound between devices. The preview has not been tested on the main Windows system.
+
+## Releases
+
+**0.7.0 developer preview** is a separate portable build from the new Rust + Slint interface. It does not replace the earlier tray utility.
+
+For the earlier per-monitor tray utility, choose **[0.5.11 preview](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.5.11)** ([installer](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.5.11/DeskGlide-Setup-0.5.11.exe) · [ZIP](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.5.11/DeskGlide-0.5.11-Windows-x64.zip)).
+
+[Browse the complete release history](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases).
+
+## Technology
+
+Rust · Slint 1.19.1 · Windows x64
+
+<a href="https://slint.dev/"><img src="assets/made-with-slint.svg" alt="Made with Slint" width="160"></a>

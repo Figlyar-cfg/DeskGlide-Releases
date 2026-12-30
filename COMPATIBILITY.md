@@ -2,7 +2,7 @@
 
 [На главную](README.md)
 
-1. Скачайте [портативный ZIP](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.7.0-preview.b84ba14d/DeskGlide-0.7.0-preview-b84ba14d-Windows-x64.zip) и сверьте SHA-256 с [описанием выпуска](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.7.0-preview.b84ba14d).
+1. Скачайте [портативный ZIP](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.7.0-preview.b84ba14d/DeskGlide-0.7.0-preview-b84ba14d-Windows-x64.zip).
 2. Перенесите архив в отдельную виртуальную Windows 11 x64 и распакуйте весь комплект.
 3. Запустите **DeskGlide.exe** под обычной учётной записью. Установщика в этом комплекте нет.
 4. OCR — дополнительная функция. **Движок и языковые модели не входят в ZIP**. Следуйте инструкции `OCR-OPTIONAL.txt` из архива с точными версиями и контрольными суммами компонентов. При необходимости установите в гостевой Windows [распространяемый пакет Visual C++ x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).

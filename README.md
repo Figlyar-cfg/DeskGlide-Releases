@@ -1,42 +1,43 @@
-# DeskGlide
+[English](README.md) · **[Русский](README.ru.md)**
 
-![DeskGlide: a window moving between two monitors](deskglide-banner.svg)
+![DeskGlide: two displays, with the window switcher active on just one](deskglide-banner.svg)
 
-**Switch windows on one screen. Leave the other screen alone.** DeskGlide is a native Windows 11 tray utility for multi-monitor desktops. It also lets you adjust an app’s volume without opening the mixer.
+# DeskGlide for Windows
 
-**[Releases for Windows x64](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.5.11)** · **0.5.11 preview** · [По-русски](#по-русски)
+Point at one screen and press **Alt + Tab**. Only its windows enter the switcher; the other screen stays as it was. DeskGlide lives in the Windows 11 notification area and also lets you adjust an app’s volume from its taskbar icon.
 
-## Controls
+**[Download the installer ↗](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.5.11/DeskGlide-Setup-0.5.11.exe)** · [ZIP package](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.5.11/DeskGlide-0.5.11-Windows-x64.zip) · [Release notes & SHA-256](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.5.11)  
+Windows 11 x64 · 0.5.11 preview · Unsigned
 
-| Gesture | What happens |
+## Four things to try
+
+| When you want to… | Do this |
 | :--- | :--- |
-| **Alt + Tab** | Switch between windows on the monitor under the pointer. |
-| **Win + D** | Show the desktop on that monitor only. Press again to restore the windows DeskGlide minimized. |
-| **Ctrl + Shift + M** | Move the active window to the next monitor, regardless of the pointer. Enable this in settings first. |
-| **Scroll over a taskbar app icon** | Change that app’s volume, not the system volume. You can set the step size. |
+| Switch windows on one display | Put the pointer on that display and press <kbd>Alt</kbd> + <kbd>Tab</kbd>. |
+| See the desktop without disturbing the other screen | Press <kbd>Win</kbd> + <kbd>D</kbd> with the pointer on the target display. Press again to restore the windows DeskGlide minimized. |
+| Send the active window to the next monitor | Enable window transfer in settings, then press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd>. The pointer can stay where it is. |
+| Turn down one app, not the whole PC | Scroll over its icon on the taskbar. Set the volume step in settings. |
 
-Each feature has its own switch. Open settings from the tray icon to change a shortcut or turn off a feature. Full-screen surfaces and windows that Windows does not allow to move are skipped. App-volume control uses identifiable Core Audio sessions, with improved grouped-window and taskbar identity matching. The additional exact Shell resolver was verified for Telegram on Windows 11 build 26300 and is limited to that build. Other builds use the established routes; shared, ambiguous or exclusive audio sessions may not be safely controllable.
+Each control can be turned off separately. Open the DeskGlide tray menu beside the clock to change shortcuts, adjust settings or quit.
 
-## Get started
+## First launch
 
-1. Download **[DeskGlide-Setup-0.5.11.exe](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.5.11/DeskGlide-Setup-0.5.11.exe)** or the [ZIP package](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/download/v0.5.11/DeskGlide-0.5.11-Windows-x64.zip).
-2. Open the file and choose one of the two modes:
+- **Just trying it?** Choose **Run without installing**. It needs no administrator rights and won’t change what starts at sign-in. Elevated windows may be out of reach.
+- **Keeping it?** Choose **Install or update** and approve the Windows prompt with your own administrator account. DeskGlide starts at sign-in; an update keeps your settings.
 
-   | Install or update | Run without installing |
-   | :--- | :--- |
-   | Approve the Windows UAC prompt for your own administrator account. DeskGlide starts in the tray at sign-in. Existing settings are kept when upgrading. | No administrator rights or startup changes. Recommended for trying DeskGlide; it may not control windows running as administrator. |
+This preview is **not digitally signed**. If Windows shows *Unknown publisher*, compare the SHA-256 of your download with the [published hashes](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.5.11). Leave SmartScreen, antivirus and UAC enabled. If your PC does not allow unsigned apps, ask its administrator.
 
-3. Look for the DeskGlide icon beside the clock. If it’s hidden, open the tray overflow (**⌃**). Use the tray menu to open settings or quit.
+<details>
+<summary><strong>Compatibility and limits of 0.5.11</strong></summary>
 
-**Unsigned preview.** Windows may show “Unknown publisher.” Compare the download’s SHA-256 with the release notes; don’t disable SmartScreen, antivirus or UAC. If your PC blocks unsigned apps, check with its administrator.
+- DeskGlide skips full-screen surfaces and windows Windows does not allow it to move.
+- Taskbar volume works when DeskGlide can match the icon to a Core Audio session. Shared, ambiguous or exclusive sessions may not be controllable.
+- This preview improves matching for grouped windows and nonstandard taskbar IDs. Its additional matching method was verified with Telegram on Windows 11 build 26300 and runs only on that build. Other builds use the existing methods.
+- 142 audio regression checks and 109 project tests passed. Upgrading from 0.5.10 was tested; a clean install on a separate PC has not yet been verified.
+- This version works offline, has no ads or telemetry, and does not check for updates. Find new downloads in [Releases](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases).
 
-## About this preview
-
-- **Tested:** 142 independent audio regression checks and 109 project tests passed. Telegram wheel control was confirmed on Windows build 26300. An upgrade from 0.5.10 was verified on an existing installation. A clean install on a separate PC has not yet been verified.
-- **Privacy:** No ads or telemetry. DeskGlide 0.5.11 works offline and does not check for updates. Optional verified updates are in development.
+</details>
 
 ## По-русски
 
-**DeskGlide** управляет окнами на нескольких мониторах в Windows 11 x64. Наведи курсор на нужный монитор: **Alt + Tab** переключает только его окна, а **Win + D** сворачивает их и возвращает при повторном нажатии. **Ctrl + Shift + M** переносит активное окно на другой монитор независимо от курсора; эту функцию нужно включить в настройках. Колесо над значком на панели задач меняет громкость только этого приложения.
-
-**[Релизы](https://github.com/Figlyar-cfg/DeskGlide-Releases/releases/tag/v0.5.11)** → в разделе **Assets** выбери **DeskGlide-Setup-0.5.11.exe** или ZIP. Для автозапуска в трее выбери **«Установить или обновить»**. Чтобы попробовать без прав администратора, выбери **«Запустить без установки»**. Сборка пока без цифровой подписи и автообновления. В 0.5.11 улучшена поддержка групп окон и нестандартных идентификаторов. Дополнительный механизм проверен на Telegram и включён только на Windows 11 build 26300. На других сборках используются обычные механизмы. Общие, неоднозначные и эксклюзивные аудиосессии могут не поддерживать безопасную регулировку.
+[Скачать DeskGlide и прочитать инструкцию на русском →](README.ru.md)

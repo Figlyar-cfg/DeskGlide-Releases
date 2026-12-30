@@ -1,9 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="336" viewBox="0 0 1440 336">
-<title id="title">DeskGlide</title><desc id="desc">The blue and cyan Shift icon beside DeskGlide, showing a window moving between monitors.</desc>
-<defs><linearGradient id="bg" x2="1" y2="0"><stop stop-color="#0d131e"/><stop offset="1" stop-color="#141f2b"/></linearGradient><linearGradient id="plate" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1b3746"/><stop offset="1" stop-color="#152a37"/></linearGradient><linearGradient id="ink" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2a77e7"/><stop offset="1" stop-color="#56e4df"/></linearGradient><linearGradient id="shift-ink" x1="20%" y1="100%" x2="78%" y2="0%"><stop stop-color="#1646D8"/><stop offset="1" stop-color="#328CFF"/></linearGradient><linearGradient id="shift-signal" x1="25%" y1="90%" x2="66%" y2="0%"><stop stop-color="#14A3E5"/><stop offset="1" stop-color="#54E6E0"/></linearGradient><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#6990a4" opacity=".22"/></pattern></defs>
-<rect width="1440" height="336" rx="20" fill="url(#bg)"/><rect x="666" y="12" width="752" height="312" rx="16" fill="url(#grid)"/>
-<g transform="translate(56 37) scale(2.3125)"><path fill="url(#shift-ink)" d="M3 9.5h11.4a2 2 0 0 1 1.94 2.48L13.5 23.3a5 5 0 0 1-4.85 3.78H3a2 2 0 0 1-2-2V11.5a2 2 0 0 1 2-2Z"/><path fill="url(#shift-signal)" d="M23.35 4.93H29a2 2 0 0 1 2 2V20.5a2 2 0 0 1-2 2H17.6a2 2 0 0 1-1.94-2.48l2.84-11.31a5 5 0 0 1 4.85-3.78Z"/></g>
-<text x="55" y="208" font-family="Arial,sans-serif" font-weight="600" font-size="108" letter-spacing="-6.6" fill="#f3f8fa">DeskGlide</text>
-<text x="62" y="271" font-family="Arial,sans-serif" font-size="27" fill="#b5c5ce">Window controls for multi-monitor desktops</text>
-<g stroke-linejoin="round" stroke-linecap="round"><rect x="770" y="138" width="224" height="131" rx="8" fill="#142331" stroke="#68879a" stroke-width="2.5"/><path d="M771 252h222" stroke="#476273" stroke-width="2"/><path d="M882 270v12m-33 2h66" stroke="#698a9b" stroke-width="3"/><rect x="821" y="165" width="103" height="66" rx="4" fill="none" stroke="#8baec1" stroke-width="2" stroke-dasharray="5 6" opacity=".85"/>
-<rect x="1045" y="59" width="287" height="169" rx="10" fill="url(#plate)" stroke="#98c9d1" stroke-width="2.6"/><path d="M1046 208h285" stroke="#4c7887" stroke-width="2"/><path d="M1188 229v14m-39 2h78" stroke="#89a8b5" stroke-width="3"/><path d="M938 185h39q20 0 34-15l29-30q14-15 32-15h20" fill="none" stroke="#53e1d7" stroke-width="3"/><path d="m1084 118 9 7-9 7" fill="none" stroke="#53e1d7" stroke-width="3"/><rect x="1111" y="91" width="134" height="84" rx="6" fill="#1b3d52" stroke="url(#ink)" stroke-width="3"/><path d="M1112 109h132" stroke="#5498b0" stroke-width="2"/><circle cx="1123" cy="100" r="2" fill="#59daca"/><circle cx="1132" cy="100" r="2" fill="#518fbd"/><path d="m1219 155 17 13-9 1-2 9z" fill="#effaff" stroke="#152736" stroke-width="2"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="236" viewBox="0 0 1040 236" role="img" aria-labelledby="title description">
+  <title id="title">DeskGlide</title>
+  <desc id="description">A pair of monitors share one stand line. A window stays put on the first display while Alt + Tab selects a window on the second.</desc>
+  <defs><linearGradient id="shift-ink" x1="20%" y1="100%" x2="78%" y2="0%"><stop stop-color="#1646D8"/><stop offset="1" stop-color="#328CFF"/></linearGradient><linearGradient id="shift-signal" x1="25%" y1="90%" x2="66%" y2="0%"><stop stop-color="#14A3E5"/><stop offset="1" stop-color="#54E6E0"/></linearGradient></defs>
+  <rect x="1" y="1" width="1038" height="234" rx="14" fill="#121b23" stroke="#394852" stroke-width="2"/>
+  <g transform="translate(43 39) scale(1.48)"><path fill="url(#shift-ink)" d="M3 9.5h11.4a2 2 0 0 1 1.94 2.48L13.5 23.3a5 5 0 0 1-4.85 3.78H3a2 2 0 0 1-2-2V11.5a2 2 0 0 1 2-2Z"/><path fill="url(#shift-signal)" d="M23.35 4.93H29a2 2 0 0 1 2 2V20.5a2 2 0 0 1-2 2H17.6a2 2 0 0 1-1.94-2.48l2.84-11.31a5 5 0 0 1 4.85-3.78Z"/></g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="41" y="158" font-size="75" font-weight="650" letter-spacing="-3.5" fill="#f3f6f7">DeskGlide</text>
+    <text x="46" y="196" font-family="Consolas,monospace" font-size="16" letter-spacing="2.1" fill="#b9c9d0">WINDOWS 11 / x64</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M491 182H995" stroke="#344550" stroke-width="1.5"/>
+    <!-- Display 1, undisturbed: a static landscape in a window. -->
+    <rect x="512" y="65" width="164" height="99" rx="5" fill="#1c2a35" stroke="#7f95a4" stroke-width="2"/>
+    <path d="M579 164v15m29-15v15m-41 1h54" stroke="#8395a1" stroke-width="2.5"/>
+    <rect x="537" y="83" width="111" height="63" rx="3" fill="#243745" stroke="#9eafba" stroke-width="1.5"/>
+    <path d="M538 94h109" stroke="#7e94a4" stroke-width="1.4"/>
+    <circle cx="548" cy="89" r="1.7" fill="#acbdc6"/><circle cx="554" cy="89" r="1.7" fill="#798f9c"/>
+    <path d="m546 137 22-23 13 13 18-21 34 31" stroke="#839eac" stroke-width="1.6"/>
+    <!-- Display 2, active: the middle window is selected. -->
+    <rect x="701" y="36" width="259" height="127" rx="6" fill="#203540" stroke="#a3d8dd" stroke-width="2.6"/>
+    <path d="M812 164v15m34-15v15m-48 1h63" stroke="#a4bdc5" stroke-width="2.6"/>
+    <rect x="720" y="73" width="48" height="44" rx="3" fill="#2b424e" stroke="#63838f" stroke-width="1.5"/>
+    <rect x="880" y="73" width="61" height="44" rx="3" fill="#2b424e" stroke="#63838f" stroke-width="1.5"/>
+    <rect x="777" y="60" width="92" height="68" rx="4" fill="#21414c" stroke="#62e1dd" stroke-width="3"/>
+    <path d="M779 74h88" stroke="#72b4bb" stroke-width="1.5"/>
+    <rect x="787" y="84" width="20" height="31" rx="1" fill="#3c6975"/>
+    <path d="M814 88h38m-38 8h30m-30 8h33" stroke="#8ab6be" stroke-width="2"/>
+    <path d="m849 109 9 23 4-8 9-3Z" fill="#f2f7fa" stroke="#11252e" stroke-width="1.7"/>
+  </g>
+  <g font-family="Consolas,monospace" font-size="14" text-anchor="middle" fill="#c2d0d5">
+    <rect x="778" y="193" width="39" height="23" rx="4" fill="#20323c" stroke="#627986"/><text x="797.5" y="209">Alt</text>
+    <text x="829" y="209">+</text>
+    <rect x="841" y="193" width="42" height="23" rx="4" fill="#20323c" stroke="#627986"/><text x="862" y="209">Tab</text>
+  </g>
+</svg>
